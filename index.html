@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloraByte | Smart Greenhouse System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1b4332; /* Deep Green */
+            --accent: #d4af37;  /* Gold/Brass */
+            --bg-light: #f8f9fa;
+            --text-dark: #1a1a1a;
+            --glass: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* --- Custom Scrollbar --- */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 5px; }
+
+        /* --- Navigation --- */
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(27, 67, 50, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        .logo span { color: var(--accent); }
+
+        nav ul { display: flex; list-style: none; gap: 30px; }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        nav ul li a:hover { color: var(--accent); }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 10%;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .stem-tag {
+            background: var(--accent);
+            color: black;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 0.8rem;
+        }
+
+        /* --- Sections Style --- */
+        section { padding: 100px 10%; }
+        .title-group { text-align: center; margin-bottom: 60px; }
+        .title-group h2 { font-size: 2.5rem; color: var(--primary); text-transform: uppercase; }
+        .line { width: 60px; height: 4px; background: var(--accent); margin: 10px auto; }
+
+        /* --- Problem & Solution --- */
+        .split-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .info-card {
+            background: white;
+            padding: 40px;
+            border-left: 5px solid var(--primary);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border-radius: 10px;
+        }
+
+        .info-card h3 { color: var(--primary); margin-bottom: 15px; }
+
+        /* --- Features Cards --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-box {
+            background: var(--primary);
+            color: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            transition: 0.4s;
+            text-align: center;
+        }
+
+        .feature-box:hover { transform: translateY(-10px); background: #2d6a4f; }
+        .feature-box i { font-size: 3rem; color: var(--accent); margin-bottom: 20px; display: block; }
+
+        /* --- Prototype Gallery --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .photo-placeholder {
+            width: 100%;
+            height: 300px;
+            border-radius: 15px;
+            overflow: hidden; /* عشان لو الصورة كبيرة متطلعش برا الحواف */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-placeholder:hover {
+            transform: scale(1.02); /* زووم خفيف لما تقف عليها بالماوس */
+        }
+
+        .photo-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- Team --- */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .member-card {
+            text-align: center;
+        }
+
+        .member-img {
+            width: 180px;
+            height: 180px;
+            margin: 0 auto 20px;
+            border: 5px solid white;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-radius: 50%;
+            overflow: hidden; /* تمنع أي أطراف مربعة للصورة تظهر */
+            background: #eee;
+        }
+
+        .member-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* بتخلي الصورة تملأ الدائرة بشكل مظبوط بدون مط */
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 50px 10%;
+        }
+
+        /* Animations */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s all ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FLORA<span>BYTE</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Project</a></li>
+            <li><a href="#specs">Technology</a></li>
+            <li><a href="#prototype">Gallery</a></li>
+            <li><a href="#team">Team</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="stem-tag">STEM 6th OCTOBER | GRADE 11</div>
+        <h1>FLORA BYTE</h1>
+        <p>A Precision Closed-Loop Smart Greenhouse System engineered for sustainable agriculture in arid environments.</p>
+        <a href="#about" class="btn" style="background: var(--accent); padding: 15px 40px; border-radius: 50px; text-decoration: none; color: black; font-weight: bold;">EXPLORE PROJECT</a>
+    </header>
+
+    <section id="about" class="reveal">
+        <div class="title-group">
+            <h2>The Challenge & Solution</h2>
+            <div class="line"></div>
+        </div>
+        <div class="split-grid">
+            <div class="info-card">
+                <h3>The Problem</h3>
+                <p>Egypt faces a rapid population surge reaching 110 million, demanding an expansion into desert regions. However, the harsh climate and high water evaporation rates make traditional farming nearly impossible for sensitive crops like Orchids and Coriander.</p>
+            </div>
+            <div class="info-card">
+                <h3>Our Vision</h3>
+                <p>FloraByte introduces a fully automated, ESP-32 based greenhouse that simulates a "closed-loop" feedback environment. We optimize every drop of water and every photon of light to ensure maximum yield with minimum resources.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="specs" style="background: #edf2f4;" class="reveal">
+        <div class="title-group">
+            <h2>System Core Technologies</h2>
+            <div class="line"></div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-box">
+                <h3>ESP-32 Control</h3>
+                <p>The brain of the system processing real-time data from multiple sensor arrays with high efficiency.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Feedback Loop</h3>
+                <p>Continuous monitoring of Temperature, Light, and Moisture to trigger automatic actuators instantly.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Precision Lighting</h3>
+                <p>Utilizing Gallium Nitride LED chips to emit specific wavelengths tailored for plant photosynthesis.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prototype" class="reveal">
+        <div class="title-group">
+            <h2>Project Gallery</h2>
+            <p>Our Prototype Journey, Hardware Design & Results</p>
+            <div class="line"></div>
+        </div>
+        <div class="gallery-grid">
+            <div class="photo-placeholder">
+                <img src="3d.png" alt="Prototype 3D Design">
+            </div>
+            <div class="photo-placeholder">
+                <img src="cirucit.png" alt="Circuit Design">
+            </div>
+            <div class="photo-placeholder">
+                <img src="proto1.png" alt="Prototype Build">
+            </div>
+            <div class="photo-placeholder">
+                <img src="code.png" alt="System Code">
+            </div>
+            <div class="photo-placeholder">
+                <img src="data.png" alt="Data Analysis">
+            </div>
+            <div class="photo-placeholder">
+                <img src="results.png" alt="Project Results">
+            </div>
+        </div>
+    </section>
+
+    <section id="methodology" style="background: var(--primary); color: white;" class="reveal">
+        <div class="title-group">
+            <h2 style="color: white;">Technical Specs</h2>
+            <div class="line"></div>
+        </div>
+        <div style="max-width: 900px; margin: 0 auto; line-height: 2;">
+            <p><strong>Sensors:</strong> Soil Moisture (Capacitive), DHT11 (Temp/Hum), LDR (Light Intensity).</p>
+            <p><strong>Automation:</strong> Closed-loop control for Drip Irrigation and Ventilation fans.</p>
+            <p><strong>Structure:</strong> Even-span design for optimized wind resistance and solar capture.</p>
+            <p><strong>Efficiency:</strong> Targeted for a 40% reduction in water consumption compared to open-field desert farming.</p>
+        </div>
+    </section>
+
+    <section id="team" class="reveal">
+        <div class="title-group">
+            <h2>The Minds Behind FloraByte</h2>
+            <div class="line"></div>
+        </div>
+        <div class="team-grid">
+            <div class="member-card">
+                <div class="member-img">
+                    <img src="anwer.png" alt="Ahmed Anwar">
+                </div>
+                <h4>Ahmed Anwar</h4>
+                <p style="font-size: 0.8rem; color: #666;">Head of Mechanical Track || Robo Club</p>
+            </div>
+            <div class="member-card">
+                <div class="member-img">
+                    <img src="asser.png" alt="Asser Hatem">
+                </div>
+                <h4>Asser Hatem</h4>
+                <p style="font-size: 0.8rem; color: #666;">Mentor Biology Club</p>
+            </div>
+            <div class="member-card">
+                <div class="member-img">
+                    <img src="kero.png" alt="Kyrollois Youssef">
+                </div>
+                <h4>Kyrollois Youssef</h4>
+                <p style="font-size: 0.8rem; color: #666;">Vice-President Chemistry Club</p>
+            </div>
+            <div class="member-card">
+                <div class="member-img">
+                    <img src="habib.png" alt="Yousef Habib">
+                </div>
+                <h4>Yousef Habib</h4>
+                <p style="font-size: 0.8rem; color: #666;">Vice-President Hack Club </p>
+                <p style="font-size: 0.8rem; color: #666;">Senior Web Developer & Cybersecurity Junior</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>STEM HIGH SCHOOL FOR BOYS - 6th OF OCTOBER</p>
+        <p style="color: var(--accent); font-weight: bold; margin: 10px 0;">TEAM 10229</p>
+        <p>&copy; 2026 FloraByte Project | Grade 11 Semester 2</p>
+    </footer>
+
+    <script>
+        // Scroll Reveal Logic
+        window.addEventListener('scroll', reveal);
+        function reveal() {
+            var reveals = document.querySelectorAll('.reveal');
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add('active');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
