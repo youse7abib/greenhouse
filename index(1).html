@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Greenhouse - Competition Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">SmartGreen</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="live-indicator"></span>
+                Competition Project 2026
+            </div>
+            <h1 class="hero-title">
+                Smart <span class="highlight">Greenhouse</span><br>
+                System
+            </h1>
+            <p class="hero-description">
+                An intelligent IoT-powered greenhouse that monitors and optimizes growing conditions 
+                in real-time. Sustainable agriculture meets cutting-edge technology for the future of farming.
+            </p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary">Explore Features</a>
+                <a href="https://github.com/youse7abib/greenhouse" target="_blank" class="btn btn-secondary">
+                    <span>📂</span> View on GitHub
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">24.5°C</span>
+                    <span class="stat-label">Temperature</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">68%</span>
+                    <span class="stat-label">Humidity</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">42%</span>
+                    <span class="stat-label">Soil Moisture</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">850</span>
+                    <span class="stat-label">Light (lux)</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Project</span>
+                <h2 class="section-title">What is Smart Greenhouse?</h2>
+                <p class="section-desc">A comprehensive IoT solution for automated plant cultivation</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <span>🌿</span>
+                            <p>Greenhouse Image</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Revolutionizing Agriculture with Technology</h3>
+                    <p>
+                        Our Smart Greenhouse system combines IoT sensors, automated controls, and data analytics 
+                        to create the perfect growing environment. Whether you are a hobbyist or a commercial farmer, 
+                        this system helps you grow healthier plants with less effort and resources.
+                    </p>
+                    <p>
+                        The system continuously monitors environmental parameters and automatically adjusts 
+                        irrigation, ventilation, and lighting to maintain optimal conditions for your crops.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="feature-icon">⚡</span>
+                            <div>
+                                <h4>Energy Efficient</h4>
+                                <p>Reduces power consumption by up to 60%</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">💧</span>
+                            <div>
+                                <h4>Water Saving</h4>
+                                <p>Smart irrigation saves up to 40% water</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">📈</span>
+                            <div>
+                                <h4>Higher Yields</h4>
+                                <p>Optimized conditions boost crop production</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Key Features</span>
+                <h2 class="section-title">What Makes It Smart</h2>
+                <p class="section-desc">Advanced sensors and automation working together</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">📡</div>
+                    <h3>Real-time Monitoring</h3>
+                    <p>Continuous tracking of temperature, humidity, soil moisture, and light levels with precision sensors updating every second.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">🤖</div>
+                    <h3>Auto Irrigation</h3>
+                    <p>Smart watering system that activates based on soil moisture thresholds, preventing over or under-watering automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">📊</div>
+                    <h3>Data Analytics</h3>
+                    <p>Comprehensive dashboard with historical data, growth trends, and predictive analytics for optimal yields.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">📱</div>
+                    <h3>Mobile Control</h3>
+                    <p>Manage your greenhouse from anywhere using the companion mobile app with push notifications and remote controls.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">☀️</div>
+                    <h3>Climate Control</h3>
+                    <p>Automated ventilation and shading systems maintain perfect temperature and humidity levels throughout the day.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">🌾</div>
+                    <h3>Crop Optimization</h3>
+                    <p>AI-driven recommendations for planting schedules, harvest timing, and crop rotation based on environmental data.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Technology Stack</span>
+                <h2 class="section-title">Built With Modern Tech</h2>
+                <p class="section-desc">Powerful hardware and software working in harmony</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3><span>🔧</span> Hardware</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Arduino Mega 2560</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>DHT22 Temperature & Humidity Sensor</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Soil Moisture Sensor (Capacitive)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>LDR Light Sensor Module</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Water Pump & Relay Module</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>ESP8266 WiFi Module</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3><span>💻</span> Software</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Arduino C/C++</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Python (Data Processing)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>HTML5 / CSS3 / JavaScript</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Chart.js (Data Visualization)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Firebase Realtime Database</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>MIT App Inventor (Mobile)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Project Gallery</span>
+                <h2 class="section-title">See It In Action</h2>
+                <p class="section-desc">Photos and screenshots from our project</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <div class="gallery-placeholder">
+                        <span>📷</span>
+                        <p>Greenhouse Overview</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🔌</span>
+                        <p>Circuit Board</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>📱</span>
+                        <p>Mobile App</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>📊</span>
+                        <p>Dashboard</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <span>🌱</span>
+                        <p>Plants Growing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Meet The Creators</h2>
+                <p class="section-desc">The minds behind Smart Greenhouse</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <span>
+                        <img src="anwer.png">
+                        </span>
+                    </div>
+                    <h3>Ahmed Anwar</h3>
+
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <span>
+                        <img src="habib.png">
+                        </span>
+                    </div>
+                    <h3>Yousef Habib</h3>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Development</span>
+                <h2 class="section-title">Project Timeline</h2>
+                <p class="section-desc">From concept to working prototype</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">January 2026</span>
+                        <h3>Research & Concept</h3>
+                        <p>Market analysis, feasibility study, and initial system architecture design completed.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">March 2026</span>
+                        <h3>Prototype Build</h3>
+                        <p>Physical greenhouse structure assembled with initial sensor integration and Arduino setup.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">May 2026</span>
+                        <h3>Software Development</h3>
+                        <p>Dashboard built, mobile app developed, and data models trained for crop optimization.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">July 2026</span>
+                        <h3>Testing & Refinement</h3>
+                        <p>Field testing with live crops, bug fixes, performance optimization, and documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2>Let's Connect</h2>
+                    <p>Have questions about our project? Want to collaborate? Reach out to us!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>team@smartgreenhouse.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💻</span>
+                            <div>
+                                <h4>GitHub</h4>
+                                <p>github.com/youse7abib/greenhouse</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Competition Venue, 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🌱</span>
+                        <span class="logo-text">SmartGreen</span>
+                    </a>
+                    <p>Intelligent agriculture for a sustainable future.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://github.com/youse7abib/greenhouse" target="_blank">GitHub Repo</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="GitHub">💻</a>
+                        <a href="#" class="social-link" title="Twitter">🐦</a>
+                        <a href="#" class="social-link" title="LinkedIn">💼</a>
+                        <a href="#" class="social-link" title="Email">✉️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Smart Greenhouse Project. Built for Competition.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
