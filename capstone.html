@@ -161,13 +161,13 @@
             width: 100%;
             height: 300px;
             border-radius: 15px;
-            overflow: hidden; /* عشان لو الصورة كبيرة متطلعش برا الحواف */
+            overflow: hidden; /* keeps a large photo inside the rounded edges */
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
             transition: transform 0.3s ease;
         }
         
         .photo-placeholder:hover {
-            transform: scale(1.02); /* زووم خفيف لما تقف عليها بالماوس */
+            transform: scale(1.02); /* slight zoom on hover */
         }
 
         .photo-placeholder img {
@@ -194,14 +194,14 @@
             border: 5px solid white;
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
             border-radius: 50%;
-            overflow: hidden; /* تمنع أي أطراف مربعة للصورة تظهر */
+            overflow: hidden; /* clips the square corners of the photo */
             background: #eee;
         }
 
         .member-img img {
             width: 100%;
             height: 100%;
-            object-fit: cover; /* بتخلي الصورة تملأ الدائرة بشكل مظبوط بدون مط */
+            object-fit: cover; /* fills the circle without stretching */
         }
 
         /* --- Footer --- */
@@ -223,11 +223,12 @@
     <nav>
         <div class="logo">FLORA<span>BYTE</span></div>
         <ul>
-            <li><a href="#home">Home</a></li>
+            <li><a href="index.html">Home</a></li>
             <li><a href="#about">Project</a></li>
             <li><a href="#specs">Technology</a></li>
             <li><a href="#prototype">Gallery</a></li>
             <li><a href="#team">Team</a></li>
+            <li><a href="index.html#documents">Documents</a></li>
         </ul>
     </nav>
 
@@ -287,7 +288,7 @@
                 <img src="3d.png" alt="Prototype 3D Design">
             </div>
             <div class="photo-placeholder">
-                <img src="cirucit.png" alt="Circuit Design">
+                <img src="circuit.png" alt="Circuit Design">
             </div>
             <div class="photo-placeholder">
                 <img src="proto1.png" alt="Prototype Build">
@@ -310,7 +311,7 @@
             <div class="line"></div>
         </div>
         <div style="max-width: 900px; margin: 0 auto; line-height: 2;">
-            <p><strong>Sensors:</strong> Soil Moisture (Capacitive), DHT11 (Temp/Hum), LDR (Light Intensity).</p>
+            <p><strong>Sensors:</strong> Soil Moisture (Capacitive), DHT22 (Temp/Hum), LDR (Light Intensity).</p>
             <p><strong>Automation:</strong> Closed-loop control for Drip Irrigation and Ventilation fans.</p>
             <p><strong>Structure:</strong> Even-span design for optimized wind resistance and solar capture.</p>
             <p><strong>Efficiency:</strong> Targeted for a 40% reduction in water consumption compared to open-field desert farming.</p>
@@ -339,9 +340,9 @@
             </div>
             <div class="member-card">
                 <div class="member-img">
-                    <img src="kero.png" alt="Kyrollois Youssef">
+                    <img src="kero.png" alt="Kyrillos Youssef">
                 </div>
-                <h4>Kyrollois Youssef</h4>
+                <h4>Kyrillos Youssef</h4>
                 <p style="font-size: 0.8rem; color: #666;">Vice-President Chemistry Club</p>
             </div>
             <div class="member-card">
@@ -364,6 +365,8 @@
     <script>
         // Scroll Reveal Logic
         window.addEventListener('scroll', reveal);
+        window.addEventListener('load', reveal);
+        reveal();
         function reveal() {
             var reveals = document.querySelectorAll('.reveal');
             for (var i = 0; i < reveals.length; i++) {

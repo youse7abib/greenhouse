@@ -1,0 +1,11 @@
+# Arduino build output
+build/
+*.o
+*.d
+*.elf
+*.hex
+
+# editor and OS noise
+.DS_Store
+.vscode/
+*.zip

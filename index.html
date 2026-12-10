@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Greenhouse - Competition Project</title>
+    <title>FloraByte | Closed-Loop Smart Greenhouse</title>
+    <meta name="description" content="FloraByte is a 0.25 m2 closed-loop smart greenhouse that reads soil moisture, temperature, humidity and light, and runs its own pump, fan, shade and grow light. Team 10229, STEM High School for Boys, 6th of October.">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -11,18 +12,19 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">
+            <a href="#home" class="logo">
                 <span class="logo-icon">🌱</span>
-                <span class="logo-text">SmartGreen</span>
+                <span class="logo-text">FloraByte</span>
             </a>
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#technology">Technology</a></li>
+                <li><a href="#about">Project</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#hardware">Hardware</a></li>
                 <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#documents">Documents</a></li>
                 <li><a href="#team">Team</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="capstone.html">Full Report</a></li>
             </ul>
             <button class="mobile-menu-btn" id="mobileMenuBtn">
                 <span></span>
@@ -40,44 +42,40 @@
         <div class="hero-content">
             <div class="hero-badge">
                 <span class="live-indicator"></span>
-                Competition Project 2026
+                Team 10229 &middot; Grade 11 &middot; STEM 6th of October
             </div>
             <h1 class="hero-title">
-                Smart <span class="highlight">Greenhouse</span><br>
-                System
+                Flora<span class="highlight">Byte</span>
             </h1>
             <p class="hero-description">
-                An intelligent IoT-powered greenhouse that monitors and optimizes growing conditions 
-                in real-time. Sustainable agriculture meets cutting-edge technology for the future of farming.
+                A 0.25 m² closed-loop greenhouse that keeps a bed of orchids and coriander alive on its own.
+                It reads soil moisture, air temperature and humidity, and light, then switches a pump, a fan,
+                a shade and a grow light without anyone watching it.
             </p>
             <div class="hero-buttons">
-                <a href="#features" class="btn btn-primary">Explore Features</a>
-                <a href="https://github.com/youse7abib/greenhouse" target="_blank" class="btn btn-secondary">
-                    <span>📂</span> View on GitHub
+                <a href="capstone.html" class="btn btn-primary">Read the Full Report</a>
+                <a href="https://github.com/youse7abib/greenhouse" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <span>📂</span> Source &amp; Firmware
                 </a>
             </div>
             <div class="hero-stats">
                 <div class="stat-item">
-                    <span class="stat-number">24.5°C</span>
-                    <span class="stat-label">Temperature</span>
+                    <span class="stat-number">0.25 m²</span>
+                    <span class="stat-label">Footprint</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">68%</span>
-                    <span class="stat-label">Humidity</span>
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Sensors</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">42%</span>
-                    <span class="stat-label">Soil Moisture</span>
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Actuators</span>
                 </div>
                 <div class="stat-item">
-                    <span class="stat-number">850</span>
-                    <span class="stat-label">Light (lux)</span>
+                    <span class="stat-number">5 days</span>
+                    <span class="stat-label">Logged</span>
                 </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <div class="scroll-arrow"></div>
         </div>
     </section>
 
@@ -85,50 +83,50 @@
     <section class="about" id="about">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">About Project</span>
-                <h2 class="section-title">What is Smart Greenhouse?</h2>
-                <p class="section-desc">A comprehensive IoT solution for automated plant cultivation</p>
+                <span class="section-tag">The Project</span>
+                <h2 class="section-title">What is FloraByte?</h2>
+                <p class="section-desc">A closed-loop greenhouse built for arid soil</p>
             </div>
             <div class="about-grid">
                 <div class="about-image">
                     <div class="about-img-wrapper">
-                        <div class="about-img-placeholder">
-                            <span>🌿</span>
-                            <p>Greenhouse Image</p>
-                        </div>
+                        <img src="proto1.png" alt="The FloraByte prototype greenhouse">
                     </div>
                 </div>
                 <div class="about-content">
-                    <h3>Revolutionizing Agriculture with Technology</h3>
+                    <h3>Growing in a Desert Climate</h3>
                     <p>
-                        Our Smart Greenhouse system combines IoT sensors, automated controls, and data analytics 
-                        to create the perfect growing environment. Whether you are a hobbyist or a commercial farmer, 
-                        this system helps you grow healthier plants with less effort and resources.
+                        Egypt's population is pushing past 110 million and farming is moving into the desert,
+                        where the heat and the evaporation rate make sensitive crops hard to keep. FloraByte is
+                        a small answer to that: an even-span greenhouse of recycled wood and flattened plastic
+                        bottles, instrumented so it looks after itself.
                     </p>
                     <p>
-                        The system continuously monitors environmental parameters and automatically adjusts 
-                        irrigation, ventilation, and lighting to maintain optimal conditions for your crops.
+                        Every reading is compared against a threshold, and the matching actuator switches.
+                        The pump waters when the soil dries out, the fan and the shade handle heat, and the
+                        grow light covers a dark day. A 20x4 LCD shows what the system is doing, and the whole
+                        run is logged so the growth cycle can be reviewed afterwards.
                     </p>
                     <div class="about-features">
                         <div class="about-feature">
-                            <span class="feature-icon">⚡</span>
-                            <div>
-                                <h4>Energy Efficient</h4>
-                                <p>Reduces power consumption by up to 60%</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
                             <span class="feature-icon">💧</span>
                             <div>
-                                <h4>Water Saving</h4>
-                                <p>Smart irrigation saves up to 40% water</p>
+                                <h4>Water on Demand</h4>
+                                <p>Irrigation runs from the soil reading, not a timer</p>
                             </div>
                         </div>
                         <div class="about-feature">
-                            <span class="feature-icon">📈</span>
+                            <span class="feature-icon">🌡️</span>
                             <div>
-                                <h4>Higher Yields</h4>
-                                <p>Optimized conditions boost crop production</p>
+                                <h4>Heat Handled</h4>
+                                <p>Fan at 25 C, shade at 35 C</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <span class="feature-icon">♻️</span>
+                            <div>
+                                <h4>Built From Scrap</h4>
+                                <p>Recycled frame and bottle glazing</p>
                             </div>
                         </div>
                     </div>
@@ -137,56 +135,56 @@
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
+    <!-- How It Works -->
+    <section class="features" id="how">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Key Features</span>
-                <h2 class="section-title">What Makes It Smart</h2>
-                <p class="section-desc">Advanced sensors and automation working together</p>
+                <span class="section-tag">Control Loop</span>
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-desc">Read the sensors, compare against the thresholds, switch the actuators</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="feature-card-icon">📡</div>
-                    <h3>Real-time Monitoring</h3>
-                    <p>Continuous tracking of temperature, humidity, soil moisture, and light levels with precision sensors updating every second.</p>
+                    <div class="feature-card-icon">💧</div>
+                    <h3>Soil Moisture to Pump</h3>
+                    <p>A capacitive probe on A0. Past 950 on the dry side the pump relay closes and waters until the reading comes back into range.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-card-icon">🤖</div>
-                    <h3>Auto Irrigation</h3>
-                    <p>Smart watering system that activates based on soil moisture thresholds, preventing over or under-watering automatically.</p>
+                    <div class="feature-card-icon">🌬️</div>
+                    <h3>Temperature to Fan</h3>
+                    <p>A DHT22 on D6 reports temperature and humidity. Above 25 C the ventilation fan runs.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-card-icon">📊</div>
-                    <h3>Data Analytics</h3>
-                    <p>Comprehensive dashboard with historical data, growth trends, and predictive analytics for optimal yields.</p>
+                    <div class="feature-card-icon">☂️</div>
+                    <h3>Heat to Shade</h3>
+                    <p>Above 35 C a servo pulls the shade across to 180 degrees, and back to 0 when it cools.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-card-icon">📱</div>
-                    <h3>Mobile Control</h3>
-                    <p>Manage your greenhouse from anywhere using the companion mobile app with push notifications and remote controls.</p>
+                    <div class="feature-card-icon">🔆</div>
+                    <h3>Light to Grow Light</h3>
+                    <p>An LDR on A1. When the inverted reading drops to 300 or below the lamp switches on.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-card-icon">☀️</div>
-                    <h3>Climate Control</h3>
-                    <p>Automated ventilation and shading systems maintain perfect temperature and humidity levels throughout the day.</p>
+                    <div class="feature-card-icon">🖥️</div>
+                    <h3>Live Readout</h3>
+                    <p>A 20x4 I2C LCD cycles three screens every three seconds: climate, soil, and light.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-card-icon">🌾</div>
-                    <h3>Crop Optimization</h3>
-                    <p>AI-driven recommendations for planting schedules, harvest timing, and crop rotation based on environmental data.</p>
+                    <div class="feature-card-icon">⚙️</div>
+                    <h3>Tunable Thresholds</h3>
+                    <p>Every threshold is a constant at the top of the sketch, so it can be retuned without touching the logic.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Technology Section -->
-    <section class="technology" id="technology">
+    <!-- Hardware -->
+    <section class="technology" id="hardware">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Technology Stack</span>
-                <h2 class="section-title">Built With Modern Tech</h2>
-                <p class="section-desc">Powerful hardware and software working in harmony</p>
+                <span class="section-tag">Build</span>
+                <h2 class="section-title">Hardware and Code</h2>
+                <p class="section-desc">Everything inside the frame, and what runs on it</p>
             </div>
             <div class="tech-grid">
                 <div class="tech-category">
@@ -194,27 +192,39 @@
                     <div class="tech-items">
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Arduino Mega 2560</span>
+                            <span>Arduino UNO compatible board (the firmware here)</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>DHT22 Temperature & Humidity Sensor</span>
+                            <span>ESP-32 (the final build, per the report)</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Soil Moisture Sensor (Capacitive)</span>
+                            <span>DHT22 Temperature &amp; Humidity Sensor</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>LDR Light Sensor Module</span>
+                            <span>Capacitive Soil Moisture Sensor</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Water Pump & Relay Module</span>
+                            <span>LDR Light Sensor</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>ESP8266 WiFi Module</span>
+                            <span>4-Channel 5 V Relay Module (active LOW)</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>12 V DC Water Pump &amp; 12 V DC Fan</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>Hobby Servo for the Shade</span>
+                        </div>
+                        <div class="tech-item">
+                            <span class="tech-dot"></span>
+                            <span>20x4 I2C LCD at 0x27</span>
                         </div>
                     </div>
                 </div>
@@ -227,68 +237,112 @@
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Python (Data Processing)</span>
+                            <span>Adafruit DHT Sensor Library</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>HTML5 / CSS3 / JavaScript</span>
+                            <span>LiquidCrystal_I2C 1.1.2 (vendored)</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Chart.js (Data Visualization)</span>
+                            <span>HTML5 / CSS3 / JavaScript (this report)</span>
                         </div>
                         <div class="tech-item">
                             <span class="tech-dot"></span>
-                            <span>Firebase Realtime Database</span>
-                        </div>
-                        <div class="tech-item">
-                            <span class="tech-dot"></span>
-                            <span>MIT App Inventor (Mobile)</span>
+                            <span>Git &amp; GitHub Pages</span>
                         </div>
                     </div>
                 </div>
+            </div>
+            <p class="tech-note">
+                The written report describes the final build on an ESP-32 with a Wi-Fi dashboard. The firmware in
+                this repository is the Arduino stage: plain 5 V logic, no network. Both are in
+                <a href="docs/report.pdf">docs/report.pdf</a>.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title">See It In Action</h2>
+                <p class="section-desc">Design, build, code and results</p>
+            </div>
+            <div class="gallery-grid">
+                <a class="gallery-item" href="3d.png" target="_blank" rel="noopener">
+                    <img src="3d.png" alt="3D model of the greenhouse">
+                    <span class="gallery-caption">3D model</span>
+                </a>
+                <a class="gallery-item" href="circuit.png" target="_blank" rel="noopener">
+                    <img src="circuit.png" alt="Circuit design">
+                    <span class="gallery-caption">Circuit design</span>
+                </a>
+                <a class="gallery-item" href="proto1.png" target="_blank" rel="noopener">
+                    <img src="proto1.png" alt="Assembled prototype">
+                    <span class="gallery-caption">Prototype build</span>
+                </a>
+                <a class="gallery-item" href="code.png" target="_blank" rel="noopener">
+                    <img src="code.png" alt="The firmware in the Arduino IDE">
+                    <span class="gallery-caption">Firmware</span>
+                </a>
+                <a class="gallery-item" href="data.png" target="_blank" rel="noopener">
+                    <img src="data.png" alt="Logged sensor readings">
+                    <span class="gallery-caption">Logged data</span>
+                </a>
+                <a class="gallery-item" href="results.png" target="_blank" rel="noopener">
+                    <img src="results.png" alt="Project results">
+                    <span class="gallery-caption">Results</span>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section class="gallery" id="gallery">
+    <!-- Documents -->
+    <section class="features" id="documents">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">Project Gallery</span>
-                <h2 class="section-title">See It In Action</h2>
-                <p class="section-desc">Photos and screenshots from our project</p>
+                <span class="section-tag">Documents</span>
+                <h2 class="section-title">The Written Work</h2>
+                <p class="section-desc">Proposal, poster, portfolio and the full report</p>
             </div>
-            <div class="gallery-grid">
-                <div class="gallery-item large">
-                    <div class="gallery-placeholder">
-                        <span>📷</span>
-                        <p>Greenhouse Overview</p>
-                    </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-card-icon">📄</div>
+                    <h3>Full Report</h3>
+                    <p>Methods, hardware, the five days of logged readings, analysis and conclusions.</p>
+                    <a href="docs/report.pdf">Open report.pdf</a>
                 </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <span>🔌</span>
-                        <p>Circuit Board</p>
-                    </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">📘</div>
+                    <h3>Portfolio</h3>
+                    <p>The Egypt Grand Challenges research, prior solutions and the design process behind FloraByte.</p>
+                    <a href="docs/portfolio.pdf">Open portfolio.pdf</a>
                 </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <span>📱</span>
-                        <p>Mobile App</p>
-                    </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">🖼️</div>
+                    <h3>Poster</h3>
+                    <p>The A4 competition poster: problem, system, hardware and results on one sheet.</p>
+                    <a href="docs/poster.pdf">Open poster.pdf</a>
                 </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <span>📊</span>
-                        <p>Dashboard</p>
-                    </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">📝</div>
+                    <h3>Proposal</h3>
+                    <p>The capstone proposal: the problem statement, the plan and the project design.</p>
+                    <a href="docs/proposal.pdf">Open proposal.pdf</a>
                 </div>
-                <div class="gallery-item">
-                    <div class="gallery-placeholder">
-                        <span>🌱</span>
-                        <p>Plants Growing</p>
-                    </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">🌐</div>
+                    <h3>Web Write-Up</h3>
+                    <p>The challenge, the system, the gallery and the technical specs, as a page.</p>
+                    <a href="capstone.html">Open the write-up</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card-icon">⌨️</div>
+                    <h3>Firmware</h3>
+                    <p>The integrated sketch, the four subsystem sketches it grew from, and the wiring notes.</p>
+                    <a href="https://github.com/youse7abib/greenhouse/tree/main/firmware" target="_blank" rel="noopener">Browse firmware/</a>
                 </div>
             </div>
         </div>
@@ -300,124 +354,36 @@
             <div class="section-header">
                 <span class="section-tag">Our Team</span>
                 <h2 class="section-title">Meet The Creators</h2>
-                <p class="section-desc">The minds behind Smart Greenhouse</p>
+                <p class="section-desc">Team 10229, STEM High School for Boys, 6th of October</p>
             </div>
             <div class="team-grid">
                 <div class="team-card">
                     <div class="team-avatar">
-                        <span>
-                        <img src="anwer.png">
-                        </span>
+                        <img src="anwer.png" alt="Ahmed Anwar">
                     </div>
                     <h3>Ahmed Anwar</h3>
-
+                    <p class="team-role">Head of Mechanical Track, Robo Club</p>
                 </div>
                 <div class="team-card">
                     <div class="team-avatar">
-                        <span>
-                        <img src="habib.png">
-                        </span>
+                        <img src="kero.png" alt="Kyrillos Youssef">
+                    </div>
+                    <h3>Kyrillos Youssef</h3>
+                    <p class="team-role">Vice-President, Chemistry Club</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="habib.png" alt="Yousef Habib">
                     </div>
                     <h3>Yousef Habib</h3>
-
+                    <p class="team-role">Vice-President, Hack Club &middot; Web &amp; firmware</p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Timeline Section -->
-    <section class="timeline-section" id="timeline">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Development</span>
-                <h2 class="section-title">Project Timeline</h2>
-                <p class="section-desc">From concept to working prototype</p>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">January 2026</span>
-                        <h3>Research & Concept</h3>
-                        <p>Market analysis, feasibility study, and initial system architecture design completed.</p>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <img src="asser.png" alt="Asser Hatem">
                     </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">March 2026</span>
-                        <h3>Prototype Build</h3>
-                        <p>Physical greenhouse structure assembled with initial sensor integration and Arduino setup.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">May 2026</span>
-                        <h3>Software Development</h3>
-                        <p>Dashboard built, mobile app developed, and data models trained for crop optimization.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">July 2026</span>
-                        <h3>Testing & Refinement</h3>
-                        <p>Field testing with live crops, bug fixes, performance optimization, and documentation.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <span class="section-tag">Get In Touch</span>
-                    <h2>Let's Connect</h2>
-                    <p>Have questions about our project? Want to collaborate? Reach out to us!</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <span class="contact-icon">📧</span>
-                            <div>
-                                <h4>Email</h4>
-                                <p>team@smartgreenhouse.com</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-icon">💻</span>
-                            <div>
-                                <h4>GitHub</h4>
-                                <p>github.com/youse7abib/greenhouse</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-icon">📍</span>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Competition Venue, 2026</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-                    </form>
+                    <h3>Asser Hatem</h3>
+                    <p class="team-role">Mentor, Biology Club</p>
                 </div>
             </div>
         </div>
@@ -428,42 +394,41 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <a href="#" class="logo">
+                    <a href="#home" class="logo">
                         <span class="logo-icon">🌱</span>
-                        <span class="logo-text">SmartGreen</span>
+                        <span class="logo-text">FloraByte</span>
                     </a>
-                    <p>Intelligent agriculture for a sustainable future.</p>
+                    <p>A closed-loop greenhouse for arid soil.</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Quick Links</h4>
+                    <h4>Project</h4>
                     <ul>
-                        <li><a href="#home">Home</a></li>
                         <li><a href="#about">About</a></li>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#how">How It Works</a></li>
+                        <li><a href="#hardware">Hardware</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
                     </ul>
                 </div>
                 <div class="footer-links">
-                    <h4>Resources</h4>
+                    <h4>Documents</h4>
                     <ul>
-                        <li><a href="https://github.com/youse7abib/greenhouse" target="_blank">GitHub Repo</a></li>
-                        <li><a href="#gallery">Gallery</a></li>
-                        <li><a href="#team">Team</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="capstone.html">Full write-up</a></li>
+                        <li><a href="docs/report.pdf">Report (PDF)</a></li>
+                        <li><a href="docs/portfolio.pdf">Portfolio (PDF)</a></li>
+                        <li><a href="docs/poster.pdf">Poster (PDF)</a></li>
                     </ul>
                 </div>
-                <div class="footer-social">
-                    <h4>Follow Us</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link" title="GitHub">💻</a>
-                        <a href="#" class="social-link" title="Twitter">🐦</a>
-                        <a href="#" class="social-link" title="LinkedIn">💼</a>
-                        <a href="#" class="social-link" title="Email">✉️</a>
-                    </div>
+                <div class="footer-links">
+                    <h4>Code</h4>
+                    <ul>
+                        <li><a href="https://github.com/youse7abib/greenhouse" target="_blank" rel="noopener">GitHub repository</a></li>
+                        <li><a href="https://github.com/youse7abib/greenhouse/tree/main/firmware" target="_blank" rel="noopener">Firmware</a></li>
+                        <li><a href="https://github.com/youse7abib/greenhouse/tree/main/hardware" target="_blank" rel="noopener">Wiring notes</a></li>
+                    </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2026 Smart Greenhouse Project. Built for Competition.</p>
+                <p>&copy; 2026 FloraByte &middot; Team 10229 &middot; STEM High School for Boys, 6th of October</p>
             </div>
         </div>
     </footer>
